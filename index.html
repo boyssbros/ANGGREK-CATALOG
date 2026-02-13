@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Orchid Luxury Gallery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    background:#0a0a0a;
+    color:#e6d8a8;
+    font-family:"Inter", sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#000;
+    border-bottom:1px solid rgba(212,175,55,0.4);
+}
+
+.logo{
+    font-family:"Playfair Display", serif;
+    font-size:26px;
+    letter-spacing:3px;
+}
+
+.menu{
+    font-size:14px;
+    opacity:0.7;
+}
+
+/* HERO */
+.hero{
+    position:relative;
+    width:100%;
+    overflow:hidden;
+}
+
+.hero img{
+    width:100%;
+    height:auto;
+    display:none;
+}
+
+.hero img.active{
+    display:block;
+}
+
+/* overlay cinematic */
+.hero::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.8));
+}
+
+/* HERO TEXT */
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}
+
+.hero-text h1{
+    font-family:"Playfair Display", serif;
+    font-size:48px;
+    letter-spacing:4px;
+    margin:0;
+}
+
+.hero-text p{
+    opacity:0.8;
+    margin-top:10px;
+}
+
+/* SECTION */
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.section-title{
+    text-align:center;
+    font-family:"Playfair Display", serif;
+    font-size:32px;
+    letter-spacing:4px;
+    margin-bottom:40px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+/* CARD */
+.card{
+    background:#0f0f0f;
+    border:1px solid rgba(212,175,55,0.3);
+    border-radius:14px;
+    overflow:hidden;
+    transition:0.35s ease;
+    opacity:0;
+    transform:translateY(40px);
+}
+
+.card.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(212,175,55,0.3);
+}
+
+.card img{
+    width:100%;
+    height:240px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:18px;
+    text-align:center;
+}
+
+.nama{
+    font-family:"Playfair Display", serif;
+    font-size:20px;
+    margin-bottom:8px;
+}
+
+.harga{
+    color:#d4af37;
+    margin-bottom:8px;
+}
+
+.status{
+    font-size:13px;
+    opacity:0.7;
+    margin-bottom:14px;
+}
+
+/* BUTTON */
+.btn{
+    padding:10px 18px;
+    border:1px solid #d4af37;
+    color:#d4af37;
+    text-decoration:none;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#d4af37;
+    color:#000;
+    box-shadow:0 0 12px #d4af37;
+}
+
+/* FOOTER */
+.footer{
+    padding:40px;
+    text-align:center;
+    background:#000;
+    border-top:1px solid rgba(212,175,55,0.3);
+    opacity:0.8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">ANGGREK HIAS PREMIUM</div>
+    <div class="menu">Premium Orchid Collection</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <img src="ambatukam.jpg" class="active">
+    <img src="mas-imut.jpg">
+    <img src="fuadd.jpg">
+
+    <div class="hero-text">
+        <h1>Luxury Orchid</h1>
+        <p>Koleksi Anggrek Eksklusif</p>
+    </div>
+</div>
+
+<div class="container">
+
+<div class="section-title">KOLEKSI EKSKLUSIF</div>
+
+<div class="grid">
+
+<div class="card">
+<img src="bulan-premium.jpg">
+<div class="card-body">
+<div class="nama">Anggrek Bulan Premium</div>
+<div class="harga">Rp 975.000</div>
+<div class="status">Tersedia</div>
+<a class="btn" href="https://wa.me/6282323738530?text=Saya mau pesan Anggrek Bulan Premium">Pesan</a>
+</div>
+</div>
+
+<div class="card">
+<img src="anggrek-vanda-royal.jpg">
+<div class="card-body">
+<div class="nama">Anggrek Vanda Royal</div>
+<div class="harga">Rp 300.000</div>
+<div class="status">Tersedia</div>
+<a class="btn" href="https://wa.me/6282323738530?text=Saya mau pesan Anggrek Vanda Royal">Pesan</a>
+</div>
+</div>
+
+<div class="card">
+<img src="orchid- (1).jpg">
+<div class="card-body">
+<div class="nama">Anggrek Bulan Pink</div>
+<div class="harga">Rp 820.000</div>
+<div class="status">Tersedia</div>
+<a class="btn" href="https://wa.me/6282323738530?text=Saya mau pesan Anggrek Bulan Pink">Pesan</a>
+</div>
+</div>
+
+<div class="card">
+<img src="orchid- (2).jpg">
+<div class="card-body">
+<div class="nama">Anggrek Vanda Ungu</div>
+<div class="harga">Rp 580.000</div>
+<div class="status">Tersedia</div>
+<a class="btn" href="https://wa.me/6282323738530?text=Saya mau pesan Anggrek Vanda Ungu">Pesan</a>
+</div>
+</div>
+
+<div class="card">
+<img src="orchid- (3).jpg">
+<div class="card-body">
+<div class="nama">Anggrek Papua Rantai</div>
+<div class="harga">Rp 880.000</div>
+<div class="status">Tersedia</div>
+<a class="btn" href="https://wa.me/6282323738530?text=Saya mau pesan Anggrek Papua Rantai">Pesan</a>
+</div>
+</div>
+
+<div class="card">
+<img src="orchid- (4).jpg">
+<div class="card-body">
+<div class="nama">Anggrek Bulan Pink</div>
+<div class="harga">Rp 280.000</div>
+<div class="status">Tersedia</div>
+<a class="btn" href="https://wa.me/6282323738530?text=Saya mau pesan Anggrek Bulan Pink">Pesan</a>
+</div>
+</div>
+
+<div class="card">
+<img src="orchid- (5).jpg">
+<div class="card-body">
+<div class="nama">Anggrek Bulan Putih</div>
+<div class="harga">Rp 880.000</div>
+<div class="status">Tersedia</div>
+<a class="btn" href="https://wa.me/6282323738530?text=Saya mau pesan Anggrek Bulan Putih">Pesan</a>
+</div>
+</div>
+
+<div class="card">
+<img src="orchid- (6).jpg">
+<div class="card-body">
+<div class="nama">Anggrek Dendrobium Putih</div>
+<div class="harga">Rp 980.000</div>
+<div class="status">Tersedia</div>
+<a class="btn" href="https://wa.me/6282323738530?text=Saya mau pesan Anggrek Dendrobium Putih">Pesan</a>
+</div
+</div>
+
+
+</div>
+</div>
+
+<div class="footer">
+© 2026 Sadam & Team Orchid Gallery
+</div>
+
+<script>
+
+/* slider banner */
+let slides=document.querySelectorAll(".hero img");
+let i=0;
+setInterval(()=>{
+slides[i].classList.remove("active");
+i=(i+1)%slides.length;
+slides[i].classList.add("active");
+},4000);
+
+/* animasi muncul produk */
+let cards=document.querySelectorAll(".card");
+window.addEventListener("scroll",()=>{
+cards.forEach(card=>{
+let top=card.getBoundingClientRect().top;
+if(top<window.innerHeight-50){
+card.classList.add("show");
+}
+});
+});
+
+</script>
+
+</body>
+</html>
